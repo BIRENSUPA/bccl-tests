@@ -1,6 +1,6 @@
 #
 # Copyright (c) 2026, NVIDIA CORPORATION. All rights reserved.
-# Copyright (c) 2020-2026 Shanghai Biren Technology Co., Ltd. All rights reserved.
+# Copyright (c) 2024-2026 Shanghai Biren Technology Co., Ltd. All rights reserved.
 #
 # See LICENSE.txt for license information
 #

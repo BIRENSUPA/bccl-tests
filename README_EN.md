@@ -74,7 +74,7 @@ See `--help` for the complete list. Group-parallel runs (`NCCL_TESTS_SPLIT`), co
 
 ## License
 
-BCCL Tests is distributed under the BSD-3 license (inherited from nccl-tests); see [LICENSE.txt](LICENSE.txt) and [NOTICES.txt](NOTICES.txt).
+BCCL Tests is distributed under the BSD-3 license (inherited from nccl-tests); see [LICENSE.txt](LICENSE.txt) and [Third_Party_Open_Source_Software_Notice.md](Third_Party_Open_Source_Software_Notice.md).
 
 ---
 

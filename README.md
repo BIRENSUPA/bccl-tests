@@ -74,7 +74,7 @@ mpirun -np 64 -N 8 ./build/all_reduce_perf -b 8 -e 8G -f 2 -g 1
 
 ## 许可证
 
-BCCL Tests 以 BSD-3 许可发布（继承自 nccl-tests），详见 [LICENSE.txt](LICENSE.txt) 与 [NOTICES.txt](NOTICES.txt)。
+BCCL Tests 以 BSD-3 许可发布（继承自 nccl-tests），详见 [LICENSE.txt](LICENSE.txt) 与 [Third_Party_Open_Source_Software_Notice.md](Third_Party_Open_Source_Software_Notice.md)。
 
 ---
 

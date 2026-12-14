@@ -1,17 +1,23 @@
-Notices and Licenses file
-_______________________________________________________________
+# Third Party Open Source Software Notice
 
-Dependencies on NVIDIA nccl-tests v2.20.0 (BSD-3)
+## Copyright Notice
 
-Copyright (c) 2016-2026, NVIDIA CORPORATION.  All rights reserved.
-Modifications Copyright (c) 2024-2026 Shanghai Biren Technology Co., Ltd.
-All rights reserved.
+Copyright (c) 2024-2026 Shanghai Biren Technology Co., Ltd.
 
-BCCL Tests is derived from NVIDIA nccl-tests v2.20.0 and inherits its
-BSD-3 license, reproduced below. Biren modifications and additions are
-licensed under the same BSD-3 license.
+`bccl-tests` is licensed under the BSD 3-Clause License, except for the third-party components listed below.
 
- Redistribution and use in source and binary forms, with or without
+## Licenses for Third-Party Components
+
+The following sections contain licensing information for the third-party libraries used by `bccl-tests`.
+
+**nccl-tests**
+
+**Copyright**: Copyright (c) 2016-2026, NVIDIA CORPORATION.  All rights reserved.
+
+**License**: BSD-3-Clause
+
+```
+Redistribution and use in source and binary forms, with or without
  modification, are permitted provided that the following conditions
  are met:
   * Redistributions of source code must retain the above copyright
@@ -19,7 +25,7 @@ licensed under the same BSD-3 license.
   * Redistributions in binary form must reproduce the above copyright
     notice, this list of conditions and the following disclaimer in the
     documentation and/or other materials provided with the distribution.
-  * Neither the name of NVIDIA CORPORATION nor the names of its
+  * Neither the name of NVIDIA CORPORATION, nor the names of their
     contributors may be used to endorse or promote products derived
     from this software without specific prior written permission.
 
@@ -34,3 +40,5 @@ licensed under the same BSD-3 license.
  OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+```
